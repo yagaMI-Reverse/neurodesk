@@ -5,8 +5,7 @@ Built as a portfolio piece to demonstrate senior-level frontend & UI/UX craft: g
 neon-on-dark art direction, an animated product mockup, scroll-choreographed motion, and
 accessibility baked in.
 
-🔗 **Live demo:** https://USERNAME.github.io/neurodesk/
-*(replace `USERNAME` with your GitHub username after deploy)*
+🔗 **Live demo:** https://yagami-reverse.github.io/neurodesk/
 
 ![NeuroDesk preview](./screenshot.png)
 
@@ -54,7 +53,7 @@ publishes to GitHub Pages on every push to `main`.
 
 1. Push to a GitHub repo named **`neurodesk`** (so `base` matches `/neurodesk/`).
 2. In **Settings → Pages → Build and deployment**, set **Source: GitHub Actions**.
-3. Done — your site is live at `https://USERNAME.github.io/neurodesk/`.
+3. Done — your site is live at `https://yagami-reverse.github.io/neurodesk/`.
 
 > If you rename the repo, update `base` in `vite.config.ts` to match.
 
